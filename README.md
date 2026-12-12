@@ -1,4 +1,4 @@
-> **Fork** · This repository tracks [the upstream coding assistant](https://github.com/abrar225/FIXO_CLI/network). The documentation below describes the inherited project.
+> Fork of [Abrar-Akhunji/FIXO_CLI](https://github.com/Abrar-Akhunji/FIXO_CLI). See the [upstream history](https://github.com/Abrar-Akhunji/FIXO_CLI/commits/HEAD/) for the original development work.
 
 # ⚡ Fixo CLI
 > **TypeScript coding agent CLI with multi-provider LLM integration**
