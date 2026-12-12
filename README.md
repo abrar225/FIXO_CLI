@@ -1,3 +1,5 @@
+> **Fork** · This repository tracks [the upstream coding assistant](https://github.com/abrar225/FIXO_CLI/network). The documentation below describes the inherited project.
+
 # ⚡ Fixo CLI
 > **TypeScript coding agent CLI with multi-provider LLM integration**
 
@@ -522,22 +524,3 @@ fixo
 
 ## 📄 License
 This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
-<!-- [2025-04-28T15:39:09] docs(readme): update project documentation and overview -->
-<!-- [2025-08-12T19:28:28] style: improve formatting and badge alignment -->
-<!-- [2025-08-17T17:36:53] style: improve formatting and badge alignment -->
-<!-- [2025-09-02T20:14:36] style: improve formatting and badge alignment -->
-<!-- [2025-09-25T22:21:35] docs(readme): update project documentation and overview -->
-<!-- [2025-09-28T12:58:52] docs(readme): update project documentation and overview -->
-<!-- [2025-10-04T18:31:21] docs(readme): update project documentation and overview -->
-<!-- [2026-02-22T10:24:45] docs(readme): update project documentation and overview -->
-<!-- [2026-02-28T11:53:56] style: improve formatting and badge alignment -->
-<!-- [2026-03-02T14:22:13] docs(readme): update project documentation and overview -->
-<!-- [2026-03-05T21:38:16] docs(readme): update project documentation and overview -->
-<!-- [2026-03-14T11:58:33] docs(readme): update project documentation and overview -->
-<!-- [2026-03-23T20:17:52] style: improve formatting and badge alignment -->
-<!-- [2026-03-24T12:04:06] style: improve formatting and badge alignment -->
-<!-- [2026-03-27T12:17:00] style: improve formatting and badge alignment -->
-<!-- [2026-04-01T22:22:34] docs(readme): update project documentation and overview -->
-<!-- [2026-04-16T21:18:06] docs(readme): update project documentation and overview -->
-<!-- [2026-04-20T18:44:00] style: improve formatting and badge alignment -->
-<!-- [2026-07-31T10:57:24] docs(readme): update project documentation and overview -->
