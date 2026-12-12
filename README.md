@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="FixO CLI · Work with coding agents in the terminal.">
+
+[Source](src/) · [Documentation](docs/) · [Upstream](https://github.com/Abrar-Akhunji/FIXO_CLI)
+
 > Fork of [Abrar-Akhunji/FIXO_CLI](https://github.com/Abrar-Akhunji/FIXO_CLI). See the [upstream history](https://github.com/Abrar-Akhunji/FIXO_CLI/commits/HEAD/) for the original development work.
 
 # ⚡ Fixo CLI
